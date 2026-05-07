@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "WebGPU Conformance Test Suite",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE.txt",
+        "Version Number": "e7cad0143f136c69b345024d0a60e0d859dd7503",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/gpuweb/cts.git@e7cad0143f136c69b345024d0a60e0d859dd7503",
+        "Description": "WebGPU合规性测试套件"
+    }
+]
